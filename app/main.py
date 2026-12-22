@@ -35,6 +35,7 @@ app.add_middleware(
     CORSMiddleware,
     allow_origins=[
         "http://localhost:5173",
+        "https://cognify-ai-powered-document-q-a-rag-psi.vercel.app"
     ],
     allow_credentials=True,
     allow_methods=["*"],
