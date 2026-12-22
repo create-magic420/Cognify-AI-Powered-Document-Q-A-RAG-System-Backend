@@ -24,4 +24,4 @@ langchain-text-splitters
 langchain-groq
 
 # Embeddings
-sentence-transformers
+requests
