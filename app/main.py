@@ -366,7 +366,11 @@ def ask_question(
         }
 
     except Exception as e:
-        raise HTTPException(
-            status_code=500,
-            detail=f"Failed to generate answer: {str(e)}"
-        )
+    import traceback
+
+    traceback.print_exc()
+
+    raise HTTPException(
+        status_code=500,
+        detail=f"Failed to generate answer: {str(e)}"
+    )
