@@ -1,0 +1,27 @@
+
+# FastAPI and Server
+fastapi
+uvicorn[standard]
+
+# Database
+sqlalchemy
+psycopg[binary]
+pgvector
+
+# Validation and Configuration
+pydantic
+pydantic-settings
+python-dotenv
+
+# File Processing
+python-multipart
+pypdf
+python-docx
+
+# LangChain and RAG
+langchain-core
+langchain-text-splitters
+langchain-groq
+
+# Embeddings
+sentence-transformers
